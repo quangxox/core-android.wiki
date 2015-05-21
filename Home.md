@@ -1,13 +1,13 @@
 Welcome to the core-android wiki!
 ***
 
-[http://www.rakuten.co.jp/apprannking](http://www.rakuten.co.jp/apprannking)
+[http://apps.rakuten.co.jp/start](http://apps.rakuten.co.jp/start)
 ***
 
-[http://www.rakuten.co.jp/adultapprannking](http://www.rakuten.co.jp/adultapprannking)
+[http://apps.rakuten.co.jp/detail](http://apps.rakuten.co.jp/detail)
 ***
 
-[http://www.rakuten.co.jp/appdetail](http://www.rakuten.co.jp/appdetail)
+[http://apps.rakuten.co.jp/detail](http://apps.rakuten.co.jp/detail?appId=1001)
 ***
 
 [http://www.rakuten.co.jp/webview](http://www.rakuten.co.jp/webview)
